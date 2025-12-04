@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Changer</title>
+    <script>
+        // JavaScript function to change background color
+        function changeColor(color) {
+            console.log("Changing color to:", color); // Debugging log
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+</head>
+<body>
+    <h2>Select a Color:</h2>
+    <form>
+        <input type="radio" name="color" value="green" onclick="changeColor('green')"> Green <br>
+        <input type="radio" name="color" value="red" onclick="changeColor('red')"> Red <br>
+        <input type="radio" name="color" value="blue" onclick="changeColor('blue')"> Blue <br>
+        <input type="radio" name="color" value="black" onclick="changeColor('black')"> Black <br>
+    </form>
+</body>
+</html>

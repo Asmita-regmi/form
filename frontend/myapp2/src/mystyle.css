@@ -1,0 +1,20 @@
+.myheading{
+    color: blue;
+}
+.LIGHT{
+    background-color: white;
+    color: black;
+
+}
+.DARK{
+    background-color: black;
+    color: white;
+}
+.LIGHTBUTTON{
+    background-color: gainsboro;
+    color: whitesmoke;
+}
+.DARKBUTTON{
+    background-color:yellow ;
+    color: blueviolet;
+}
